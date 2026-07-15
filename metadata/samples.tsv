@@ -1,0 +1,11 @@
+sample_id	run_accession	geo_accession	condition	time_h	replicate
+control_1	SRR1521680	GSM1440761	control	0	1
+control_1	SRR1521681	GSM1440761	control	0	1
+control_1	SRR1521682	GSM1440761	control	0	1
+control_2	SRR1521683	GSM1440762	control	0	2
+control_2	SRR1521684	GSM1440762	control	0	2
+control_2	SRR1521685	GSM1440762	control	0	2
+nitrogen_24h_1	SRR1521720	GSM1440775	nitrogen_starvation	24	1
+nitrogen_24h_1	SRR1521721	GSM1440775	nitrogen_starvation	24	1
+nitrogen_24h_2	SRR1521722	GSM1440776	nitrogen_starvation	24	2
+nitrogen_24h_2	SRR1521723	GSM1440776	nitrogen_starvation	24	2

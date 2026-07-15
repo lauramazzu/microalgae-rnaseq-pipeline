@@ -1,0 +1,11 @@
+data/raw/
+data/trimmed/
+data/reference/
+results/
+logs/
+
+*.fastq
+*.fastq.gz
+*.sam
+*.bam
+*.bai
