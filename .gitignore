@@ -1,11 +1,54 @@
+# -------------------------
+# Large sequencing data
+# -------------------------
+
 data/raw/
 data/trimmed/
+
+# Reference genomes and indexes
 data/reference/
+
+# Analysis outputs
 results/
 logs/
 
+# Downloaded SRA folders
+SRR*/
+
+# -------------------------
+# Sequence files
+# -------------------------
+
 *.fastq
 *.fastq.gz
+*.fq
+*.fq.gz
+
 *.sam
 *.bam
 *.bai
+
+# HISAT2 index
+*.ht2
+
+# -------------------------
+# Python
+# -------------------------
+
+__pycache__/
+*.pyc
+
+# -------------------------
+# R
+# -------------------------
+
+.Rhistory
+.RData
+.Rproj.user/
+
+# -------------------------
+# Operating system
+# -------------------------
+
+.DS_Store
+Thumbs.db
